@@ -1,6 +1,10 @@
 # Gather — Event Management Portal
 
-## Internship Submission
+## Live Demo
+
+[Launch Event Management Portal](https://eventmanagementportal-1o1j.onrender.com/)
+
+## Internship Details
 
 - **Name:** Adarsh Sharma
 - **Intern ID:** CIS931
